@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farhan Habibburrahman | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:48px;
+}
+
+header p{
+    font-size:20px;
+    opacity:0.9;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+h2{
+    color:#0f172a;
+}
+
+.skill{
+    display:inline-block;
+    background:#e2e8f0;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+}
+
+.project{
+    border-left:4px solid #2563eb;
+    padding-left:15px;
+    margin-top:15px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#0f172a;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Farhan Habibburrahman</h1>
+    <p>Electronic Engineering Student | Embedded Systems & IoT Enthusiast</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>👋 About Me</h2>
+
+<p>
+Saya adalah mahasiswa semester 4 Teknik Elektronika di Politeknik Caltex Riau
+yang memiliki minat pada Embedded Systems, Internet of Things (IoT),
+dan Automation.
+</p>
+
+<p>
+Saya senang mengembangkan solusi berbasis mikrokontroler,
+mengintegrasikan sensor, dan membangun sistem yang dapat membantu
+menyelesaikan permasalahan nyata melalui teknologi.
+</p>
+
+</div>
+
+<div class="card">
+<h2>🎓 Education</h2>
+
+<p>
+<b>Politeknik Caltex Riau</b><br>
+D4 Teknik Elektronika<br>
+2024 - Sekarang
+</p>
+
+</div>
+
+<div class="card">
+<h2>⚡ Skills</h2>
+
+<span class="skill">Arduino</span>
+<span class="skill">ESP32</span>
+<span class="skill">C++</span>
+<span class="skill">Python</span>
+<span class="skill">Proteus</span>
+<span class="skill">IoT</span>
+<span class="skill">Embedded Systems</span>
+<span class="skill">Automation</span>
+
+</div>
+
+<div class="card">
+<h2>🚀 Projects</h2>
+
+<div class="project">
+<h3>Smart Home IoT</h3>
+<p>
+Sistem rumah pintar berbasis ESP32 untuk monitoring dan kontrol perangkat
+elektronik secara real-time melalui internet.
+</p>
+</div>
+
+<div class="project">
+<h3>Monitoring Suhu Berbasis ESP32</h3>
+<p>
+Sistem monitoring suhu menggunakan sensor yang mengirim data secara
+real-time menggunakan ESP32.
+</p>
+</div>
+
+</div>
+
+<div class="card">
+<h2>🏆 Organization</h2>
+
+<p>
+<b>Himpunan Mahasiswa Elektronika</b><br>
+Aktif dalam kegiatan akademik, pengembangan mahasiswa,
+serta kolaborasi proyek teknologi.
+</p>
+
+</div>
+
+<div class="card">
+<h2>🎯 Career Goals</h2>
+
+<ul>
+<li>Menjadi Embedded Systems Engineer</li>
+<li>Mengembangkan solusi IoT yang bermanfaat</li>
+<li>Mempelajari Industrial Automation & PLC</li>
+<li>Mengikuti kompetisi teknologi nasional</li>
+<li>Mendapatkan pengalaman di industri teknologi</li>
+</ul>
+
+</div>
+
+<div class="card">
+<h2>📞 Contact</h2>
+
+<p>
+📍 Pekanbaru, Riau<br>
+📧 farhanhabibburrahman@email.com<br>
+💻 github.com/farhanhabibburrahman<br>
+🔗 linkedin.com/in/farhanhabibburrahman
+</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Farhan Habibburrahman
+</footer>
+
+</body>
+</html>
